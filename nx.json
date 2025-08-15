@@ -49,5 +49,6 @@
     }
   },
   "nxCloudAccessToken": "MTQ1M2QwMGMtYTRjNy00NTRiLWE2NGYtN2YwN2UxZmM1MDc1fHJlYWQtd3JpdGU=",
-  "nxCloudUrl": "https://staging.nx.app"
+  "nxCloudUrl": "http://localhost:4202",
+  "nxCloudId": "689f6a661b7297a02a747ae7"
 }
